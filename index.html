@@ -2,334 +2,257 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#071b16">
-  <title>S 2027 P | Official Platform</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #071b16;
-      color: #f4fff9;
-    }
-    header {
-      padding: 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #24483a;
-    }
-    .brand { font-size: 23px; font-weight: 800; color: #5ee6a0; }
-    .tag { color: #a8c5b5; font-size: 12px; }
-    main { max-width: 900px; margin: auto; padding: 25px 16px; }
-    .hero {
-      padding: 35px 22px;
-      background: linear-gradient(135deg,#123d2b,#0c241d);
-      border: 1px solid #285941;
-      border-radius: 20px;
-      margin-bottom: 22px;
-    }
-    h1 { font-size: 34px; margin: 8px 0; }
-    h2 { margin-top: 0; }
-    p { color: #b8d1c3; line-height: 1.6; }
-    .green { color: #5ee6a0; }
-    .card {
-      background: #10271f;
-      border: 1px solid #294b3b;
-      border-radius: 16px;
-      padding: 20px;
-      margin-bottom: 18px;
-    }
-    input {
-      display: block;
-      width: 100%;
-      padding: 14px;
-      margin: 12px 0;
-      background: #071b16;
-      color: white;
-      border: 1px solid #426653;
-      border-radius: 9px;
-      font-size: 15px;
-    }
-    button {
-      padding: 13px 18px;
-      background: #42d88b;
-      color: #062116;
-      border: 0;
-      border-radius: 9px;
-      font-weight: bold;
-      cursor: pointer;
-    }
-    button:disabled { opacity: .5; cursor: wait; }
-    .secondary { background: #244638; color: white; }
-    .hidden { display: none !important; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit,minmax(135px,1fr));
-      gap: 12px;
-    }
-    .service {
-      padding: 18px 12px;
-      text-align: center;
-      background: #163629;
-      border: 1px solid #315b45;
-      border-radius: 12px;
-    }
-    .service strong { display: block; margin-bottom: 7px; }
-    .small { font-size: 12px; color: #a8c5b5; }
-    .message { margin-top: 12px; font-size: 14px; line-height: 1.5; }
-    .error { color: #ff9a9a; }
-    .success { color: #5ee6a0; }
-    .sid {
-      font-size: 28px;
-      font-weight: bold;
-      letter-spacing: 2px;
-      color: #5ee6a0;
-      overflow-wrap: anywhere;
-    }
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #88a899;
-      font-size: 12px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b16">
+<title>S 2027 P | Official Platform</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#071b16;color:#f4fff9}
+header{padding:20px;border-bottom:1px solid #24483a;display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:23px;font-weight:800;color:#5ee6a0}
+.tag,.small{color:#a8c5b5;font-size:12px}
+main{max-width:900px;margin:auto;padding:25px 16px}
+.hero{padding:35px 22px;background:linear-gradient(135deg,#123d2b,#0c241d);border:1px solid #285941;border-radius:20px;margin-bottom:22px}
+h1{font-size:34px;margin:8px 0}
+h2{margin-top:0}
+p{color:#b8d1c3;line-height:1.6}
+.green{color:#5ee6a0}
+.card{background:#10271f;border:1px solid #294b3b;border-radius:16px;padding:20px;margin-bottom:18px}
+input{display:block;width:100%;padding:14px;margin:12px 0;background:#071b16;color:white;border:1px solid #426653;border-radius:9px;font-size:15px}
+button{padding:13px 18px;background:#42d88b;color:#062116;border:0;border-radius:9px;font-weight:bold;cursor:pointer;margin:4px}
+button:disabled{opacity:.5}
+.secondary{background:#244638;color:white}
+.hidden{display:none!important}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px}
+.service{padding:18px 12px;text-align:center;background:#163629;border:1px solid #315b45;border-radius:12px}
+.service strong{display:block;margin-bottom:7px}
+.message{margin-top:12px;font-size:14px;line-height:1.5}
+.error{color:#ff9a9a}
+.success{color:#5ee6a0}
+.sid{font-size:28px;font-weight:bold;letter-spacing:2px;color:#5ee6a0;overflow-wrap:anywhere}
+footer{text-align:center;padding:25px;color:#88a899;font-size:12px}
+</style>
 </head>
 <body>
 
 <header>
-  <div>
-    <div class="brand">S 2027 P</div>
-    <div class="tag">A MULTIPURPOSE DIGITAL PLATFORM</div>
-  </div>
-  <div class="small">OFFICIAL PORTAL</div>
+<div>
+<div class="brand">S 2027 P</div>
+<div class="tag">A MULTIPURPOSE DIGITAL PLATFORM</div>
+</div>
+<div class="small">OFFICIAL PORTAL</div>
 </header>
 
 <main>
-  <section class="hero">
-    <div class="green">WELCOME TO THE FUTURE</div>
-    <h1>One platform.<br>Multiple services.</h1>
-    <p>
-      Register for your S-ID and access services
-      within the S 2027 P platform.
-    </p>
-    <button onclick="document.getElementById('account').scrollIntoView({behavior:'smooth'})">
-      Get Started
-    </button>
-  </section>
 
-  <section id="account" class="card">
-    <h2>Account access</h2>
-    <p id="authIntro">Register or sign in using your Nigerian phone number.</p>
+<section class="hero">
+<div class="green">WELCOME TO THE FUTURE</div>
+<h1>One platform.<br>Multiple services.</h1>
+<p>Register for your S-ID and access services within the S 2027 P platform.</p>
+<button onclick="document.getElementById('account').scrollIntoView({behavior:'smooth'})">Get Started</button>
+</section>
 
-    <div id="authForm">
-      <input id="fullName" placeholder="Full name (for new registration)">
-      <input id="phone" type="tel" placeholder="+2348012345678">
-      <button id="sendOtp" onclick="sendCode()">Send verification code</button>
-      <p class="small">Use your phone number in international format, e.g. +2348012345678.</p>
-    </div>
+<section id="account" class="card">
+<h2>Account access</h2>
+<p id="authIntro">Create an account or sign in using your email address and password.</p>
 
-    <div id="otpForm" class="hidden">
-      <p>Enter the verification code sent to your phone.</p>
-      <input id="otp" inputmode="numeric" autocomplete="one-time-code" placeholder="Enter OTP">
-      <button id="verifyBtn" onclick="verifyCode()">Verify and continue</button>
-      <button class="secondary" onclick="backToPhone()">Back</button>
-    </div>
+<div id="authForm">
+<div id="nameWrap">
+<input id="fullName" autocomplete="name" placeholder="Full name">
+</div>
 
-    <div id="accountMessage" class="message"></div>
-  </section>
+<input id="email" type="email" autocomplete="email" placeholder="Email address">
+<input id="password" type="password" autocomplete="new-password" placeholder="Password (at least 8 characters)">
 
-  <section id="dashboard" class="card hidden">
-    <h2>Your S 2027 P dashboard</h2>
-    <p>Welcome, <strong id="userName" class="green"></strong></p>
-    <p>Your unique S-ID:</p>
-    <div id="sid" class="sid">Loading...</div>
-    <p class="small">Keep your S-ID safe. It identifies your S 2027 P account.</p>
-    <button class="secondary" onclick="copyId()">Copy S-ID</button>
-    <button class="secondary" onclick="logout()">Sign out</button>
-  </section>
+<button id="submitAuth" onclick="submitAuth()">Create account</button>
+<button id="switchMode" class="secondary" onclick="toggleMode()">Already have an account? Sign in</button>
 
-  <section class="card">
-    <h2>Our services</h2>
-    <p>More services will be introduced as the platform develops.</p>
-    <div class="grid">
-      <div class="service"><strong>🪪 S 2027 P ID</strong><span class="small">Identity registration</span></div>
-      <div class="service"><strong>📱 Digital services</strong><span class="small">Coming soon</span></div>
-      <div class="service"><strong>🎁 Rewards</strong><span class="small">Coming soon</span></div>
-      <div class="service"><strong>💻 Technology</strong><span class="small">Coming soon</span></div>
-    </div>
-  </section>
+<p class="small" id="authHint">A confirmation link may be sent to your email. Your S-ID is generated automatically.</p>
+</div>
 
-  <section class="card">
-    <h2>Phone service interface</h2>
-    <p>This is a web-based service interface, not yet a live mobile-network USSD service.</p>
-    <input id="serviceCode" placeholder="Enter service code, e.g. *101#">
-    <button onclick="tryService()">Continue</button>
-    <div id="serviceMessage" class="message"></div>
-  </section>
+<div id="accountMessage" class="message" aria-live="polite"></div>
+</section>
+
+<section id="dashboard" class="card hidden">
+<h2>Your S 2027 P dashboard</h2>
+<p>Welcome, <strong id="userName" class="green"></strong></p>
+<p>Your unique S-ID:</p>
+<div id="sid" class="sid">Loading...</div>
+<p class="small">Keep your S-ID safe. It identifies your S 2027 P account.</p>
+<button class="secondary" onclick="copyId()">Copy S-ID</button>
+<button class="secondary" onclick="logout()">Sign out</button>
+</section>
+
+<section class="card">
+<h2>Our services</h2>
+<p>More services will be introduced as the platform develops.</p>
+<div class="grid">
+<div class="service"><strong>🪪 S 2027 P ID</strong><span class="small">Identity registration</span></div>
+<div class="service"><strong>📱 Digital services</strong><span class="small">Coming soon</span></div>
+<div class="service"><strong>🎁 Rewards</strong><span class="small">Coming soon</span></div>
+<div class="service"><strong>💻 Technology</strong><span class="small">Coming soon</span></div>
+</div>
+</section>
+
+<section class="card">
+<h2>Phone service interface</h2>
+<p>This is a web-based service interface, not yet a live mobile-network USSD service.</p>
+<input id="serviceCode" placeholder="Enter service code, e.g. *101#">
+<button onclick="tryService()">Continue</button>
+<div id="serviceMessage" class="message"></div>
+</section>
+
 </main>
 
 <footer>
-  S 2027 P · Powered by Sodiq Elite Solutions Technology (SliteHub)
-  <br><br>© 2027 S 2027 P. All rights reserved.
+S 2027 P · Powered by Sodiq Elite Solutions Technology (SliteHub)
+<br><br>© 2027 S 2027 P. All rights reserved.
 </footer>
 
 <script type="module">
-  import { createClient } from
-    "https://esm.sh/@supabase/supabase-js@2";
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
-  const SUPABASE_URL = "https://duthanzveopnnnheqhph.supabase.co";
-  const SUPABASE_KEY = "sb_publishable_TnYmMtj_9dwJeuk91dztPQ_Q0Tx4Kn3";
+const SUPABASE_URL = "https://duthanzveopnnnheqhph.supabase.co";
+const SUPABASE_KEY = "sb_publishable_TnYmMtj_9dwJeuk91dztPQ_Q0Tx4Kn3";
 
-  const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+const $ = id => document.getElementById(id);
 
-  let pendingPhone = "";
+let mode = "signup";
 
-  const $ = id => document.getElementById(id);
+function message(text,type=""){
+$("accountMessage").textContent=text;
+$("accountMessage").className="message "+type;
+}
 
-  function message(text, type = "") {
-    $("accountMessage").textContent = text;
-    $("accountMessage").className = "message " + type;
-  }
+function setBusy(busy){
+$("submitAuth").disabled=busy;
+$("submitAuth").textContent=busy?"Please wait...":(mode==="signup"?"Create account":"Sign in");
+}
 
-  function setBusy(buttonId, busy, busyText) {
-    const button = $(buttonId);
-    if (!button.dataset.original) {
-      button.dataset.original = button.textContent;
-    }
-    button.disabled = busy;
-    button.textContent = busy ? busyText : button.dataset.original;
-  }
+window.toggleMode=function(){
+mode=mode==="signup"?"signin":"signup";
+$("nameWrap").classList.toggle("hidden",mode==="signin");
+$("password").autocomplete=mode==="signup"?"new-password":"current-password";
+$("submitAuth").textContent=mode==="signup"?"Create account":"Sign in";
+$("switchMode").textContent=mode==="signup"?"Already have an account? Sign in":"New here? Create an account";
+$("authHint").textContent=mode==="signup"?"A confirmation link may be sent to your email. Your S-ID is generated automatically.":"Enter the email address and password you used when registering.";
+message("");
+};
 
-  window.sendCode = async function () {
-    const name = $("fullName").value.trim();
-    const phone = $("phone").value.trim();
+window.submitAuth=async function(){
+const email=$("email").value.trim().toLowerCase();
+const password=$("password").value;
+const fullName=$("fullName").value.trim();
 
-    if (!/^\+[1-9]\d{7,14}$/.test(phone)) {
-      message("Enter a valid international phone number, beginning with +.", "error");
-      return;
-    }
+if(!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+message("Enter a valid email address.","error");
+return;
+}
 
-    setBusy("sendOtp", true, "Sending...");
+if(password.length<8){
+message("Your password must contain at least 8 characters.","error");
+return;
+}
 
-    try {
-      const { error } = await supabase.auth.signInWithOtp({
-        phone,
-        options: {
-          data: name ? { full_name: name } : {}
-        }
-      });
+if(mode==="signup"&&fullName.length<2){
+message("Enter your full name to create an account.","error");
+return;
+}
 
-      if (error) throw error;
+setBusy(true);
 
-      pendingPhone = phone;
-      $("authForm").classList.add("hidden");
-      $("otpForm").classList.remove("hidden");
-      message("Verification code requested. Check your SMS.", "success");
-    } catch (error) {
-      message(error.message, "error");
-    } finally {
-      setBusy("sendOtp", false);
-    }
-  };
+try{
+if(mode==="signup"){
+const {data,error}=await supabase.auth.signUp({
+email,
+password,
+options:{
+data:{full_name:fullName},
+emailRedirectTo:"https://gbolahun455-cyber.github.io/s-2027-p-/"
+}
+});
 
-  window.verifyCode = async function () {
-    const token = $("otp").value.trim();
+if(error)throw error;
 
-    if (!token) {
-      message("Enter the verification code.", "error");
-      return;
-    }
+if(data.session){
+message("Account created. Loading your S-ID...","success");
+await loadDashboard();
+}else{
+message("Registration started. Check your email and confirm your address, then return here and sign in.","success");
+}
+}else{
+const {error}=await supabase.auth.signInWithPassword({email,password});
+if(error)throw error;
+message("Signed in. Loading your S-ID...","success");
+await loadDashboard();
+}
+}catch(error){
+message(error.message||"Something went wrong. Please try again.","error");
+}finally{
+setBusy(false);
+}
+};
 
-    setBusy("verifyBtn", true, "Verifying...");
+async function loadDashboard(){
+const {data:{user},error:userError}=await supabase.auth.getUser();
 
-    try {
-      const { error } = await supabase.auth.verifyOtp({
-        phone: pendingPhone,
-        token,
-        type: "sms"
-      });
+if(userError||!user){
+throw userError||new Error("Please sign in again.");
+}
 
-      if (error) throw error;
+const {data:profile,error}=await supabase
+.from("profiles")
+.select("full_name,s_id")
+.eq("id",user.id)
+.single();
 
-      message("Phone verified. Loading your S 2027 P account...", "success");
-      await loadDashboard();
-    } catch (error) {
-      message(error.message, "error");
-    } finally {
-      setBusy("verifyBtn", false);
-    }
-  };
+if(error){
+throw new Error("Your S-ID profile could not be loaded: "+error.message);
+}
 
-  window.backToPhone = function () {
-    $("otpForm").classList.add("hidden");
-    $("authForm").classList.remove("hidden");
-    message("");
-  };
+$("userName").textContent=profile.full_name||user.user_metadata?.full_name||user.email;
+$("sid").textContent=profile.s_id;
+$("dashboard").classList.remove("hidden");
+$("authForm").classList.add("hidden");
+$("authIntro").textContent="Your account is active.";
+$("account").scrollIntoView({behavior:"smooth"});
+}
 
-  async function loadDashboard() {
-    const { data: { user }, error: userError } =
-      await supabase.auth.getUser();
+window.copyId=async function(){
+try{
+await navigator.clipboard.writeText($("sid").textContent);
+message("S-ID copied.","success");
+}catch{
+message("Copy is unavailable in this browser.","error");
+}
+};
 
-    if (userError || !user) {
-      throw userError || new Error("Please sign in again.");
-    }
+window.logout=async function(){
+const {error}=await supabase.auth.signOut();
+if(error){
+message(error.message,"error");
+return;
+}
+location.reload();
+};
 
-    const { data: profile, error } = await supabase
-      .from("profiles")
-      .select("full_name, s_id, phone")
-      .eq("id", user.id)
-      .single();
+window.tryService=function(){
+const code=$("serviceCode").value.trim();
+$("serviceMessage").textContent=code==="*101#"?"Web service interface selected. Live USSD network access has not been activated.":"This service code is not configured yet.";
+};
 
-    if (error) {
-      throw new Error(
-        "Your profile could not be loaded: " + error.message
-      );
-    }
+const {data:{session}}=await supabase.auth.getSession();
 
-    $("userName").textContent = profile.full_name;
-    $("sid").textContent = profile.s_id;
-    $("dashboard").classList.remove("hidden");
-    $("authForm").classList.add("hidden");
-    $("otpForm").classList.add("hidden");
-    $("authIntro").textContent = "Your account is active.";
-    $("account").scrollIntoView({ behavior: "smooth" });
-  }
-
-  window.copyId = async function () {
-    const id = $("sid").textContent;
-    try {
-      await navigator.clipboard.writeText(id);
-      message("S-ID copied.", "success");
-    } catch {
-      message("Copy is unavailable in this browser.", "error");
-    }
-  };
-
-  window.logout = async function () {
-    await supabase.auth.signOut();
-    location.reload();
-  };
-
-  window.tryService = function () {
-    const code = $("serviceCode").value.trim();
-    $("serviceMessage").textContent =
-      code === "*101#"
-        ? "Web service interface selected. Live USSD network access has not been activated."
-        : "This service code is not configured yet.";
-  };
-
-  const { data: { session } } = await supabase.auth.getSession();
-
-  if (session) {
-    try {
-      await loadDashboard();
-    } catch (error) {
-      message(error.message, "error");
-    }
-  }
+if(session){
+try{
+await loadDashboard();
+}catch(error){
+message(error.message,"error");
+}
+}
 </script>
+
 </body>
 </html>
